@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    background-color: #f2f8ff;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #b9d9ff;
+}
+
+h1 {
+    color: #1262b5;
+    font-size: 35px;
+}
+
+p {
+    color: #123c72;
+    font-size: 18px;
+}
+
+input {
+    padding: 12px;
+    width: 250px;
+    border: 2px solid #b9d9ff;
+    border-radius: 15px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+a {
+    color: #1262b5;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
