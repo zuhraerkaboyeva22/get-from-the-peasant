@@ -1,40 +1,76 @@
+
+* {
+    box-sizing: border-box;
+}
+
 body {
     margin: 0;
-    background-color: #f2f8ff;
+    background-color: #f5f9f3;
     font-family: Arial, sans-serif;
+    color: #263b2b;
 }
 
 header {
     background-color: white;
-    padding: 20px;
+    padding: 25px 20px;
     text-align: center;
-    border-bottom: 2px solid #b9d9ff;
+    border-bottom: 2px solid #dcebd8;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
 }
 
 h1 {
-    color: #1262b5;
-    font-size: 35px;
+    color: #218344;
+    font-size: 38px;
+    margin: 10px;
 }
 
 p {
-    color: #123c72;
+    color: #58745d;
     font-size: 18px;
 }
 
 input {
-    padding: 12px;
-    width: 250px;
-    border: 2px solid #b9d9ff;
-    border-radius: 15px;
+    padding: 14px;
+    width: 300px;
+    max-width: 90%;
+    border: 2px solid #c9dfc5;
+    border-radius: 25px;
+    outline: none;
+    font-size: 15px;
+}
+
+input:focus {
+    border-color: #218344;
 }
 
 nav {
-    margin-top: 20px;
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
 a {
-    color: #1262b5;
+    color: #218344;
     text-decoration: none;
-    margin: 10px;
     font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+a:hover {
+    background-color: #218344;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 29px;
+    }
+
+    nav {
+        gap: 5px;
+    }
 }
