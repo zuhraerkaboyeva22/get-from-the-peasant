@@ -2,110 +2,219 @@
 <!DOCTYPE html>
 <html lang="uz">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DEHQONDAN OL</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dehqondan ol — yangi mahsulotlar</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<header>
-    <h1>🌿 DEHQONDAN OL</h1>
-    <p>Dehqondan to‘g‘ridan-to‘g‘ri sizga!</p>
-
-    <input type="text" placeholder="Mahsulot qidiring...">
-
-    <nav>
-        <a href="#home">Bosh sahifa</a>
-        <a href="#products">Mahsulotlar</a>
-        <a href="#farmers">Dehqonlar</a>
-        <a href="#cart">Savatcha</a>
-        <a href="#about">Biz haqimizda</a>
-        <a href="#contact">Aloqa</a>
-    </nav>
+<header class="header">
+  <a class="logo" href="#home">🌿 Dehqondan ol</a>
+  <button class="menu-btn" onclick="toggleMenu()">☰</button>
+  <nav id="nav">
+    <a href="#home">Bosh sahifa</a>
+    <a href="#products">Mahsulotlar</a>
+    <a href="#farmers">Dehqonlar</a>
+    <a href="#about">Biz haqimizda</a>
+    <a href="#delivery">Yetkazib berish</a>
+    <a href="#contact">Aloqa</a>
+    <a href="#login">Kirish</a>
+    <a href="#cart">🛒 Savatcha <span id="cart-count">0</span></a>
+  </nav>
 </header>
 
-<section id="home" class="hero">
-    <h2>Tabiiy mahsulotlar — dehqonning o‘zidan!</h2>
-    <p>Yangi, toza va hamyonbop mahsulotlarni biz bilan xarid qiling.</p>
-    <a href="#products" class="btn">Xarid qilish</a>
-</section>
-
-<section id="products">
-    <h2>🌱 Bizning mahsulotlar</h2>
-
-    <div class="products">
-
-        <div class="card">
-            <div class="emoji">🍅</div>
-            <h3>Pomidor</h3>
-            <p>1 kg — 12 000 so‘m</p>
-            <button>Savatga qo‘shish</button>
-        </div>
-
-        <div class="card">
-            <div class="emoji">🥒</div>
-            <h3>Bodring</h3>
-            <p>1 kg — 8 000 so‘m</p>
-            <button>Savatga qo‘shish</button>
-        </div>
-
-        <div class="card">
-            <div class="emoji">🥔</div>
-            <h3>Kartoshka</h3>
-            <p>1 kg — 6 000 so‘m</p>
-            <button>Savatga qo‘shish</button>
-        </div>
-
-        <div class="card">
-            <div class="emoji">🍎</div>
-            <h3>Olma</h3>
-            <p>1 kg — 15 000 so‘m</p>
-            <button>Savatga qo‘shish</button>
-        </div>
-
-        <div class="card">
-            <div class="emoji">🥕</div>
-            <h3>Sabzi</h3>
-            <p>1 kg — 5 000 so‘m</p>
-            <button>Savatga qo‘shish</button>
-        </div>
-
-        <div class="card">
-            <div class="emoji">🍇</div>
-            <h3>Uzum</h3>
-            <p>1 kg — 18 000 so‘m</p>
-            <button>Savatga qo‘shish</button>
-        </div>
-
+<main>
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <span class="tag">🌱 Tabiiylik — dasturxoningizda</span>
+      <h1>Mahsulotni <span>dehqonning</span> o‘zidan oling!</h1>
+      <p>Yangi, sifatli va hamyonbop mahsulotlar — ortiqcha vositachilarsiz, to‘g‘ridan-to‘g‘ri fermerlardan.</p>
+      <a class="btn" href="#products">Mahsulotlarni ko‘rish →</a>
     </div>
-</section>
+    <div class="hero-picture">🥬🍅🥕</div>
+  </section>
 
-<section id="farmers">
-    <h2>👨‍🌾 Bizning dehqonlar</h2>
-    <p>Mahsulotlar bevosita fermer va dehqonlardan yetkazib beriladi.</p>
-</section>
+  <section class="benefits">
+    <div>🌿 <b>Tabiiy mahsulot</b><small>Yangi va saralangan</small></div>
+    <div>🤝 <b>To‘g‘ridan-to‘g‘ri</b><small>Dehqondan xarid</small></div>
+    <div>💰 <b>Qulay narx</b><small>Ortiqcha xarajatlarsiz</small></div>
+    <div>🚚 <b>Yetkazib berish</b><small>Qulay buyurtma</small></div>
+  </section>
 
-<section id="cart">
-    <h2>🛒 Savatcha</h2>
-    <p>Tanlagan mahsulotlaringiz shu yerda bo‘ladi.</p>
-</section>
+  <section id="products" class="section">
+    <div class="section-heading">
+      <span class="tag">Bizning mahsulotlar</span>
+      <h2>Yangi mahsulotlar</h2>
+      <p>O‘zingizga kerakli mahsulotni tanlang.</p>
+    </div>
 
-<section id="about">
-    <h2>Biz haqimizda</h2>
-    <p>Dehqondan ol — fermerlar va xaridorlarni birlashtiruvchi onlayn platforma.</p>
-    <p>Bizning maqsadimiz — sifatli mahsulotlarni qulay narxlarda yetkazish.</p>
-</section>
+    <div class="product-tools">
+      <input id="search" type="search" placeholder="Mahsulot qidirish..." oninput="renderProducts()">
+      <select id="category" onchange="renderProducts()">
+        <option value="all">Barcha mahsulotlar</option>
+        <option value="Sabzavotlar">Sabzavotlar</option>
+        <option value="Mevalar">Mevalar</option>
+        <option value="Ko‘katlar">Ko‘katlar</option>
+        <option value="Sut mahsulotlari">Sut mahsulotlari</option>
+        <option value="Go‘sht">Go‘sht</option>
+        <option value="Don mahsulotlari">Don mahsulotlari</option>
+        <option value="Asal">Asal</option>
+      </select>
+    </div>
+    <div id="product-list" class="product-grid"></div>
+  </section>
 
-<section id="contact">
-    <h2>📞 Aloqa</h2>
-    <p>Biz bilan bog‘laning!</p>
-    <p>Telegram: @dehqondanol</p>
-</section>
+  <section id="cart" class="section soft-bg">
+    <div class="section-heading">
+      <span class="tag">Xaridlaringiz</span>
+      <h2>Savatcha 🛒</h2>
+      <p>Tanlagan mahsulotlaringiz shu yerda ko‘rinadi.</p>
+    </div>
+    <div id="cart-items"></div>
+    <div class="cart-total">
+      <h3>Jami: <span id="cart-total">0</span> so‘m</h3>
+      <button class="btn" onclick="checkout()">Buyurtma berish</button>
+    </div>
+  </section>
+
+  <section id="farmers" class="section">
+    <div class="section-heading">
+      <span class="tag">Bizning hamkorlar</span>
+      <h2>Dehqonlar bilan tanishing</h2>
+      <p>Mahsulotlar bevosita mehnatkash dehqon va fermerlardan.</p>
+    </div>
+    <div class="farmer-grid">
+      <article class="farmer-card"><div class="farmer-icon">👨‍🌾</div><h3>Akmal aka</h3><p>Urganch tumani</p><span>Sabzavot va poliz mahsulotlari</span></article>
+      <article class="farmer-card"><div class="farmer-icon">👩‍🌾</div><h3>Gulbahor opa</h3><p>Xiva tumani</p><span>Meva va ko‘katlar</span></article>
+      <article class="farmer-card"><div class="farmer-icon">👨‍🌾</div><h3>Otabek aka</h3><p>Qo‘shko‘pir tumani</p><span>Sut va sut mahsulotlari</span></article>
+    </div>
+  </section>
+
+  <section id="about" class="section soft-bg">
+    <div class="section-heading">
+      <span class="tag">Loyihamiz haqida</span>
+      <h2>Biz haqimizda</h2>
+    </div>
+    <div class="about-content">
+      <div class="about-icon">🌾</div>
+      <div>
+        <h3>Dehqondan ol — dehqon va xaridor o‘rtasidagi ko‘prik</h3>
+        <p>Ushbu loyiha dehqonlar yetishtirgan mahsulotlarni xaridorlarga to‘g‘ridan-to‘g‘ri taklif qilish uchun yaratilgan. Platforma orqali xaridorlar yangi mahsulotlarni qulay narxda topadi, dehqonlar esa o‘z mahsulotlarini ko‘proq mijozlarga tanitish imkoniga ega bo‘ladi.</p>
+        <ul>
+          <li>Mahalliy dehqonlarni qo‘llab-quvvatlash.</li>
+          <li>Tabiiy va yangi mahsulotlarni targ‘ib qilish.</li>
+          <li>Xaridor va sotuvchi o‘rtasidagi masofani qisqartirish.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="delivery" class="section">
+    <div class="section-heading">
+      <span class="tag">Qulay xarid</span>
+      <h2>Yetkazib berish</h2>
+      <p>Buyurtma berish juda oddiy!</p>
+    </div>
+    <div class="steps">
+      <div><strong>1</strong><h3>Mahsulot tanlang</h3><p>Kerakli mahsulotlarni savatchaga qo‘shing.</p></div>
+      <div><strong>2</strong><h3>Buyurtma bering</h3><p>Buyurtma ma’lumotlarini kiriting.</p></div>
+      <div><strong>3</strong><h3>Qabul qiling</h3><p>Yetkazib berish tafsilotlarini kelishib oling.</p></div>
+    </div>
+    <div class="delivery-note">
+      <h3>🚚 Yetkazib berish haqida</h3>
+      <p>Yetkazib berish hududi, narxi va muddati buyurtma vaqtida sotuvchi bilan kelishiladi.</p>
+    </div>
+  </section>
+
+  <section id="login" class="section soft-bg">
+    <div class="section-heading">
+      <span class="tag">Platformaga qo‘shiling</span>
+      <h2>Kirish / Ro‘yxatdan o‘tish</h2>
+      <p>Xaridor yoki dehqon sifatida ro‘yxatdan o‘ting.</p>
+    </div>
+    <div class="form-card">
+      <label>Foydalanuvchi turi</label>
+      <select id="user-role">
+        <option value="Xaridor">Xaridor</option>
+        <option value="Dehqon">Dehqon</option>
+      </select>
+      <label>Ismingiz</label>
+      <input id="user-name" placeholder="Ismingizni kiriting">
+      <label>Telefon raqamingiz</label>
+      <input id="user-phone" type="tel" placeholder="+998 90 123 45 67">
+      <button class="btn full-btn" onclick="loginUser()">Davom etish</button>
+      <p id="login-message" class="message"></p>
+    </div>
+  </section>
+
+  <section id="cabinet" class="section">
+    <div class="section-heading">
+      <span class="tag">Sotuvchilar uchun</span>
+      <h2>Dehqon kabineti</h2>
+      <p>Mahsulotingizni platformaga qo‘shing.</p>
+    </div>
+    <div class="form-card">
+      <label>Mahsulot nomi</label>
+      <input id="new-name" placeholder="Masalan: Bodring">
+      <label>Narxi (so‘m)</label>
+      <input id="new-price" type="number" min="1" placeholder="Masalan: 8000">
+      <label>O‘lchov birligi</label>
+      <select id="new-unit">
+        <option value="kg">1 kg</option>
+        <option value="dona">1 dona</option>
+        <option value="litr">1 litr</option>
+        <option value="bog‘">1 bog‘</option>
+      </select>
+      <label>Kategoriya</label>
+      <select id="new-category">
+        <option>Sabzavotlar</option>
+        <option>Mevalar</option>
+        <option>Ko‘katlar</option>
+        <option>Sut mahsulotlari</option>
+        <option>Go‘sht</option>
+        <option>Don mahsulotlari</option>
+        <option>Asal</option>
+      </select>
+      <label>Dehqon ismi</label>
+      <input id="new-farmer" placeholder="Ismingiz">
+      <button class="btn full-btn" onclick="addProduct()">Mahsulotni joylash</button>
+      <p id="farmer-message" class="message"></p>
+    </div>
+  </section>
+
+  <section id="contact" class="section soft-bg">
+    <div class="section-heading">
+      <span class="tag">Biz bilan bog‘laning</span>
+      <h2>Aloqa</h2>
+      <p>Savol va takliflaringizni yuboring.</p>
+    </div>
+    <div class="contact-layout">
+      <div class="contact-info">
+        <p>📞 Telefon: +998 90 000 00 00</p>
+        <p>✉️ Email: info@dehqondanol.uz</p>
+        <p>📍 Manzil: O‘zbekiston, Xorazm</p>
+        <p>💬 Telegram: @dehqondanol</p>
+      </div>
+      <form class="form-card" onsubmit="sendMessage(event)">
+        <input required placeholder="Ismingiz">
+        <input required type="tel" placeholder="Telefon raqamingiz">
+        <textarea required placeholder="Xabaringiz..."></textarea>
+        <button class="btn full-btn">Xabar yuborish</button>
+        <p id="contact-message" class="message"></p>
+      </form>
+    </div>
+  </section>
+</main>
 
 <footer>
-    <p>© 2026 DEHQONDAN OL. Barcha huquqlar himoyalangan.</p>
+  <a class="logo" href="#home">🌿 Dehqondan ol</a>
+  <p>Tabiiy mahsulotlar — dehqonning o‘zidan.</p>
+  <small>© 2026 Dehqondan ol. O‘quv loyihasi.</small>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>
